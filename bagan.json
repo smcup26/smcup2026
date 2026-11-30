@@ -26,8 +26,8 @@
   {
    "kat": "GANDA PUTRA",
    "hari": 1,
-   "jam": "08:15",
-   "lapangan": 2,
+   "jam": "08:40",
+   "lapangan": 1,
    "tim_a": "Berman Girsang / Arfandi Ahmad",
    "tim_b": "GUFRON GINTING / Muhammad Rizal Pahleviannur",
    "skor": "",
@@ -42,7 +42,7 @@
   {
    "kat": "GANDA PUTRA",
    "hari": 1,
-   "jam": "08:15",
+   "jam": "09:05",
    "lapangan": 3,
    "tim_a": "Sulistiyono Lie / RYAN ERIANDRA WIRA PUTRA",
    "tim_b": "Manggala Wiriya Tantra / ARIO WISNU WICAKSONO",
@@ -58,8 +58,8 @@
   {
    "kat": "GANDA PUTRA",
    "hari": 1,
-   "jam": "08:15",
-   "lapangan": 4,
+   "jam": "08:40",
+   "lapangan": 2,
    "tim_a": "Henda Febrian Egatama / Fadli",
    "tim_b": "Tri Susanto / Rizky Ferrian Ferdiansyah",
    "skor": "",
@@ -74,8 +74,8 @@
   {
    "kat": "GANDA PUTRA",
    "hari": 1,
-   "jam": "08:40",
-   "lapangan": 1,
+   "jam": "08:15",
+   "lapangan": 2,
    "tim_a": "Willem Amu Blegur / Angga Nugraha",
    "tim_b": "RAYHAN ABDUL JABBAR FAHMI / I Gede Arya Wiguna",
    "skor": "",
@@ -90,8 +90,8 @@
   {
    "kat": "GANDA PUTRA",
    "hari": 1,
-   "jam": "08:40",
-   "lapangan": 2,
+   "jam": "08:15",
+   "lapangan": 3,
    "tim_a": "Fahrizal Afriansyah / Sigit Suhardianto",
    "tim_b": "Julio Lukmanul Ardi / Hariet Maliki",
    "skor": "",
@@ -106,8 +106,8 @@
   {
    "kat": "GANDA PUTRA",
    "hari": 1,
-   "jam": "08:40",
-   "lapangan": 3,
+   "jam": "09:05",
+   "lapangan": 4,
    "tim_a": "Kristoforus Wilson Kia / Praditya Adi Kusudaryani",
    "tim_b": "Ferdi Tade / Mohammad Baqiyyatus Salafis Shofi",
    "skor": "",
@@ -234,8 +234,8 @@
   {
    "kat": "GANDA CAMPURAN",
    "hari": 1,
-   "jam": "09:05",
-   "lapangan": 2,
+   "jam": "09:30",
+   "lapangan": 1,
    "tim_a": "Tri Susanto / Himatul Ilma Silfia",
    "tim_b": "Henda Febrian Egatama / Dyah Fiharjatin",
    "skor": "",
@@ -251,7 +251,7 @@
    "kat": "GANDA CAMPURAN",
    "hari": 1,
    "jam": "09:05",
-   "lapangan": 3,
+   "lapangan": 1,
    "tim_a": "Pathur Razi Qnsyah / Elinora Naikteas Bano",
    "tim_b": "Willem Amu Blegur / Yunita Messe",
    "skor": "",
@@ -266,8 +266,8 @@
   {
    "kat": "GANDA CAMPURAN",
    "hari": 1,
-   "jam": "09:05",
-   "lapangan": 4,
+   "jam": "09:30",
+   "lapangan": 2,
    "tim_a": "Andien Ibnu Afdolis / Afris Killa",
    "tim_b": "Hariet Maliki / Riri syafni marjuli",
    "skor": "",
@@ -283,7 +283,7 @@
    "kat": "GANDA CAMPURAN",
    "hari": 1,
    "jam": "09:30",
-   "lapangan": 1,
+   "lapangan": 3,
    "tim_a": "Fahrizal Afriansyah / Mutmainnah Hafel",
    "tim_b": "Rizky Ferrian Ferdiansyah / Sheila Dwi Agustina",
    "skor": "",
@@ -298,8 +298,8 @@
   {
    "kat": "GANDA CAMPURAN",
    "hari": 1,
-   "jam": "09:30",
-   "lapangan": 2,
+   "jam": "09:55",
+   "lapangan": 1,
    "tim_a": "Praditya Adi Kusudaryani / Hartini Realista Lydia Solle",
    "tim_b": "Manggala Wiriya Tantra / Feni Risma Mei Diana",
    "skor": "",
@@ -314,8 +314,8 @@
   {
    "kat": "GANDA CAMPURAN",
    "hari": 1,
-   "jam": "09:30",
-   "lapangan": 3,
+   "jam": "09:05",
+   "lapangan": 2,
    "tim_a": "Syarif Hidayat Amrullah / Nesia Qurrota Ayuni",
    "tim_b": "Julio Lukmanul Ardi / Primasari Iswardani Hijriyah",
    "skor": "",
@@ -346,7 +346,7 @@
   {
    "kat": "GANDA CAMPURAN",
    "hari": 1,
-   "jam": "10:45",
+   "jam": "11:35",
    "lapangan": 1,
    "tim_a": "Sigit Suhardianto / Emmistasega Subama",
    "tim_b": null,
@@ -362,7 +362,7 @@
   {
    "kat": "GANDA CAMPURAN",
    "hari": 1,
-   "jam": "10:45",
+   "jam": "11:35",
    "lapangan": 2,
    "tim_a": null,
    "tim_b": null,
@@ -378,7 +378,7 @@
   {
    "kat": "GANDA CAMPURAN",
    "hari": 1,
-   "jam": "10:45",
+   "jam": "11:35",
    "lapangan": 3,
    "tim_a": null,
    "tim_b": null,
@@ -394,7 +394,7 @@
   {
    "kat": "GANDA CAMPURAN",
    "hari": 1,
-   "jam": "10:45",
+   "jam": "11:35",
    "lapangan": 4,
    "tim_a": null,
    "tim_b": null,
@@ -490,8 +490,8 @@
   {
    "kat": "GANDA PUTRI",
    "hari": 1,
-   "jam": "09:05",
-   "lapangan": 4,
+   "jam": "08:40",
+   "lapangan": 3,
    "tim_a": "STEFANI BERTANIA MOTTO / Audry Leiwakabessy",
    "tim_b": "Mutmainnah Hafel / shofia dewi",
    "skor": "",
@@ -506,8 +506,8 @@
   {
    "kat": "GANDA PUTRI",
    "hari": 1,
-   "jam": "09:55",
-   "lapangan": 1,
+   "jam": "08:15",
+   "lapangan": 4,
    "tim_a": "Nesia Qurrota Ayuni / Sheila Dwi Agustina",
    "tim_b": "Elinora Naikteas Bano / Indriani Rahmah",
    "skor": "",
@@ -522,8 +522,8 @@
   {
    "kat": "GANDA PUTRI",
    "hari": 1,
-   "jam": "09:30",
-   "lapangan": 4,
+   "jam": "09:55",
+   "lapangan": 2,
    "tim_a": "Rahmawati Nauval / Annisa Pangestuti Utoyo",
    "tim_b": "Mirna Oktavia Sari / Yunita Messe",
    "skor": "",
@@ -538,8 +538,8 @@
   {
    "kat": "GANDA PUTRI",
    "hari": 1,
-   "jam": "09:55",
-   "lapangan": 2,
+   "jam": "08:40",
+   "lapangan": 4,
    "tim_a": "Afris Killa / Dyah Fiharjatin",
    "tim_b": "Himatul Ilma Silfia / Emmistasega Subama",
    "skor": "",
@@ -554,7 +554,7 @@
   {
    "kat": "GANDA PUTRI",
    "hari": 1,
-   "jam": "11:10",
+   "jam": "10:45",
    "lapangan": 1,
    "tim_a": "Novita Surya Putri / Fadliah Sarita Rustam",
    "tim_b": null,
@@ -570,7 +570,7 @@
   {
    "kat": "GANDA PUTRI",
    "hari": 1,
-   "jam": "11:10",
+   "jam": "10:45",
    "lapangan": 2,
    "tim_a": "Hartini Realista Lydia Solle / Florian Mayesti Prima R Makin",
    "tim_b": null,
@@ -651,7 +651,7 @@
  "booking": {
   "hari1": {
    "mulai": "08:00",
-   "selesai": "12:00",
+   "selesai": "13:00",
    "lapangan": 4,
    "harga_per_jam": 35000
   },
@@ -663,7 +663,7 @@
   }
  },
  "jadwal_kaki": {
-  "hari1": "Semua pertandingan babak awal selesai sekitar pukul 11:35.",
+  "hari1": "Semua pertandingan babak awal selesai sekitar pukul 12.00.",
   "hari2": "Semifinal, perebutan juara 3, dan final selesai sekitar pukul 10.30, dilanjutkan penyerahan hadiah (10.30–11.15)."
  }
 }
