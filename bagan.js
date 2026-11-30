@@ -6,7 +6,7 @@
    ============================================================ */
 
 const KATS = ['GANDA PUTRA', 'GANDA PUTRI', 'GANDA CAMPURAN'];
-const URUT_RONDE = ['Play-off', '16 Besar', 'Perempat Final', 'Semifinal', 'Final'];
+const URUT_RONDE = ['Play-off', '16 Besar', 'Perempat Final', 'Semifinal', 'Perebutan Juara 3', 'Final'];
 
 function esc(s) {
   return String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -25,6 +25,7 @@ function labelSumber(ref) {
 }
 
 function kartuMatch(m, byId) {
+  const isP3 = m.ronde === 'Perebutan Juara 3';
   const nyatakanTim = (val, ref) => {
     if (val && String(val).trim()) {
       return '<span class="nm">' + esc(val) + '</span>';
@@ -33,7 +34,8 @@ function kartuMatch(m, byId) {
       return '<span class="nm"><span class="tbd">TBD — penerima bye</span></span>';
     }
     if (ref) {
-      return '<span class="nm"><span class="tbd">TBD</span> <small>' + esc(labelSumber(ref)) + '</small></span>';
+      const label = isP3 ? 'Runner up ' + ref : labelSumber(ref);
+      return '<span class="nm"><span class="tbd">TBD</span> <small>' + esc(label) + '</small></span>';
     }
     return '<span class="nm"><span class="tbd">TBD</span></span>';
   };
@@ -42,7 +44,7 @@ function kartuMatch(m, byId) {
   const badgeHari = m.hari === 2
     ? '<span class="badge hari2">HARI 2</span>'
     : '<span class="badge hari1">HARI 1</span>';
-  const badgeBo3 = m.ronde === 'Semifinal' || m.ronde === 'Final'
+  const badgeBo3 = (m.ronde === 'Semifinal' || m.ronde === 'Final' || m.ronde === 'Perebutan Juara 3')
     ? '<span class="badge bo3">BEST OF 3</span>' : '';
   const kelasFinal = m.ronde === 'Final' ? ' match final' : '';
 
@@ -67,6 +69,17 @@ function renderBagan(data) {
   if (!root) return;
   const byId = {};
   data.matches.forEach(m => byId[m.id] = m);
+
+  // Angka ringkasan diambil dari bagan.json supaya tidak pernah basi.
+  const r = data.ringkasan;
+  if (r) {
+    const elP = document.getElementById('jml-pertandingan');
+    const elT = document.getElementById('jml-tim');
+    const elB = document.getElementById('info-bye');
+    if (elP) elP.textContent = r.pertandingan;
+    if (elT) elT.textContent = r.tim;
+    if (elB && r.bye) elB.textContent = r.bye + '.';
+  }
 
   let html = '';
 

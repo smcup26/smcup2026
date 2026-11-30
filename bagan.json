@@ -2,7 +2,7 @@
  "catatan": "Pasangan diundi pada Technical Meeting 27 November 2026. Halaman ini diperbarui setelah undian.",
  "keterangan_bye": "Pasangan yang diundi pada urutan pertama menerima bye (langsung ke ronde berikutnya). Ganda Putra: 1 bye · Ganda Putri: 6 bye · Ganda Campuran: 1 bye.",
  "ringkasan": {
-  "pertandingan": 37,
+  "pertandingan": 40,
   "tim": 40,
   "bye": "Ganda Putra: 1 bye · Ganda Putri: 6 bye · Ganda Campuran: 1 bye"
  },
@@ -218,7 +218,7 @@
   {
    "kat": "GANDA PUTRA",
    "hari": 2,
-   "jam": "09:30",
+   "jam": "10:00",
    "lapangan": 1,
    "tim_a": null,
    "tim_b": null,
@@ -346,7 +346,7 @@
   {
    "kat": "GANDA PUTRI",
    "hari": 2,
-   "jam": "08:45",
+   "jam": "08:30",
    "lapangan": 1,
    "tim_a": null,
    "tim_b": null,
@@ -362,7 +362,7 @@
   {
    "kat": "GANDA PUTRI",
    "hari": 2,
-   "jam": "09:30",
+   "jam": "10:00",
    "lapangan": 2,
    "tim_a": null,
    "tim_b": null,
@@ -554,7 +554,7 @@
   {
    "kat": "GANDA CAMPURAN",
    "hari": 2,
-   "jam": "08:45",
+   "jam": "08:30",
    "lapangan": 2,
    "tim_a": null,
    "tim_b": null,
@@ -570,7 +570,7 @@
   {
    "kat": "GANDA CAMPURAN",
    "hari": 2,
-   "jam": "08:45",
+   "jam": "08:30",
    "lapangan": 3,
    "tim_a": null,
    "tim_b": null,
@@ -586,7 +586,7 @@
   {
    "kat": "GANDA CAMPURAN",
    "hari": 2,
-   "jam": "09:30",
+   "jam": "10:00",
    "lapangan": 3,
    "tim_a": null,
    "tim_b": null,
@@ -598,6 +598,54 @@
    "catatan": "",
    "id": "GC-F",
    "ronde": "Final"
+  },
+  {
+   "kat": "GANDA PUTRA",
+   "hari": 2,
+   "jam": "09:15",
+   "lapangan": 1,
+   "tim_a": null,
+   "tim_b": null,
+   "skor": "",
+   "dari": [
+    "GP-SF1",
+    "GP-SF2"
+   ],
+   "catatan": "",
+   "id": "GP-P3",
+   "ronde": "Perebutan Juara 3"
+  },
+  {
+   "kat": "GANDA PUTRI",
+   "hari": 2,
+   "jam": "09:15",
+   "lapangan": 2,
+   "tim_a": null,
+   "tim_b": null,
+   "skor": "",
+   "dari": [
+    "GPutri-SF1",
+    "GPutri-SF2"
+   ],
+   "catatan": "",
+   "id": "GPutri-P3",
+   "ronde": "Perebutan Juara 3"
+  },
+  {
+   "kat": "GANDA CAMPURAN",
+   "hari": 2,
+   "jam": "09:15",
+   "lapangan": 3,
+   "tim_a": null,
+   "tim_b": null,
+   "skor": "",
+   "dari": [
+    "GC-SF1",
+    "GC-SF2"
+   ],
+   "catatan": "",
+   "id": "GC-P3",
+   "ronde": "Perebutan Juara 3"
   }
  ],
  "booking": {
@@ -609,13 +657,13 @@
   },
   "hari2": {
    "mulai": "08:00",
-   "selesai": "10:45",
+   "selesai": "13:00",
    "lapangan": 3,
    "harga_per_jam": 35000
   }
  },
  "jadwal_kaki": {
   "hari1": "Semua pertandingan babak awal selesai sekitar pukul 11:35.",
-  "hari2": "Semifinal & final selesai sekitar pukul 10.15, dilanjutkan penyerahan hadiah (10.15–10.45)."
+  "hari2": "Semifinal, perebutan juara 3, dan final selesai sekitar pukul 10.30, dilanjutkan penyerahan hadiah (10.30–11.15)."
  }
 }
