@@ -1,10 +1,10 @@
 {
  "catatan": "Pasangan diundi pada Technical Meeting 27 November 2026. Halaman ini diperbarui setelah undian.",
- "keterangan_bye": "Pasangan yang diundi pada urutan pertama menerima bye (langsung ke ronde berikutnya). Ganda Putra: 1 bye · Ganda Putri: 6 bye · Ganda Campuran: 1 bye.",
+ "keterangan_bye": "Pasangan yang mendapat bye langsung ke babak berikutnya. Ganda Putra: 1 bye · Ganda Putri: 2 bye di penyisihan + 2 bye di perempat final · Ganda Campuran: 1 bye.",
  "ringkasan": {
   "pertandingan": 40,
   "tim": 40,
-  "bye": "Ganda Putra: 1 bye · Ganda Putri: 6 bye · Ganda Campuran: 1 bye"
+  "bye": "Ganda Putra: 1 bye · Ganda Putri: 2 bye penyisihan + 2 bye perempat final · Ganda Campuran: 1 bye"
  },
  "matches": [
   {
@@ -232,150 +232,6 @@
    "ronde": "Final"
   },
   {
-   "kat": "GANDA PUTRI",
-   "hari": 1,
-   "jam": "08:40",
-   "lapangan": 4,
-   "tim_a": "Rahmawati Nauval / Annisa Pangestuti Utoyo",
-   "tim_b": "Mirna Oktavia Sari / Yunita Messe",
-   "skor": "",
-   "dari": [
-    null,
-    null
-   ],
-   "catatan": "",
-   "id": "GPutri-PO1",
-   "ronde": "Play-off"
-  },
-  {
-   "kat": "GANDA PUTRI",
-   "hari": 1,
-   "jam": "09:05",
-   "lapangan": 1,
-   "tim_a": "Afris Killa / Dyah Fiharjatin",
-   "tim_b": "Himatul Ilma Silfia / Emmistasega Subama",
-   "skor": "",
-   "dari": [
-    null,
-    null
-   ],
-   "catatan": "",
-   "id": "GPutri-PO2",
-   "ronde": "Play-off"
-  },
-  {
-   "kat": "GANDA PUTRI",
-   "hari": 1,
-   "jam": "10:45",
-   "lapangan": 1,
-   "tim_a": "Novita Surya Putri / Fadliah Sarita Rustam",
-   "tim_b": null,
-   "skor": "",
-   "dari": [
-    "BYE-1",
-    "GPutri-PO1"
-   ],
-   "catatan": "",
-   "id": "GPutri-QF1",
-   "ronde": "Perempat Final"
-  },
-  {
-   "kat": "GANDA PUTRI",
-   "hari": 1,
-   "jam": "10:45",
-   "lapangan": 2,
-   "tim_a": "STEFANI BERTANIA MOTTO / Audry Leiwakabessy",
-   "tim_b": "Mutmainnah Hafel / shofia dewi",
-   "skor": "",
-   "dari": [
-    "BYE-2",
-    "BYE-3"
-   ],
-   "catatan": "",
-   "id": "GPutri-QF2",
-   "ronde": "Perempat Final"
-  },
-  {
-   "kat": "GANDA PUTRI",
-   "hari": 1,
-   "jam": "10:45",
-   "lapangan": 3,
-   "tim_a": "Nesia Qurrota Ayuni / Sheila Dwi Agustina",
-   "tim_b": "Elinora Naikteas Bano / Indriani Rahmah",
-   "skor": "",
-   "dari": [
-    "BYE-4",
-    "BYE-5"
-   ],
-   "catatan": "",
-   "id": "GPutri-QF3",
-   "ronde": "Perempat Final"
-  },
-  {
-   "kat": "GANDA PUTRI",
-   "hari": 1,
-   "jam": "10:45",
-   "lapangan": 4,
-   "tim_a": "Hartini Realista Lydia Solle / Florian Mayesti Prima R Makin",
-   "tim_b": null,
-   "skor": "",
-   "dari": [
-    "BYE-6",
-    "GPutri-PO2"
-   ],
-   "catatan": "",
-   "id": "GPutri-QF4",
-   "ronde": "Perempat Final"
-  },
-  {
-   "kat": "GANDA PUTRI",
-   "hari": 2,
-   "jam": "08:00",
-   "lapangan": 3,
-   "tim_a": null,
-   "tim_b": null,
-   "skor": "",
-   "dari": [
-    "GPutri-QF1",
-    "GPutri-QF2"
-   ],
-   "catatan": "",
-   "id": "GPutri-SF1",
-   "ronde": "Semifinal"
-  },
-  {
-   "kat": "GANDA PUTRI",
-   "hari": 2,
-   "jam": "08:30",
-   "lapangan": 1,
-   "tim_a": null,
-   "tim_b": null,
-   "skor": "",
-   "dari": [
-    "GPutri-QF3",
-    "GPutri-QF4"
-   ],
-   "catatan": "",
-   "id": "GPutri-SF2",
-   "ronde": "Semifinal"
-  },
-  {
-   "kat": "GANDA PUTRI",
-   "hari": 2,
-   "jam": "10:00",
-   "lapangan": 2,
-   "tim_a": null,
-   "tim_b": null,
-   "skor": "",
-   "dari": [
-    "GPutri-SF1",
-    "GPutri-SF2"
-   ],
-   "catatan": "",
-   "id": "GPutri-F",
-   "ronde": "Final"
-  },
-  {
    "kat": "GANDA CAMPURAN",
    "hari": 1,
    "jam": "09:05",
@@ -490,7 +346,7 @@
   {
    "kat": "GANDA CAMPURAN",
    "hari": 1,
-   "jam": "11:10",
+   "jam": "10:45",
    "lapangan": 1,
    "tim_a": "Sigit Suhardianto / Emmistasega Subama",
    "tim_b": null,
@@ -506,7 +362,7 @@
   {
    "kat": "GANDA CAMPURAN",
    "hari": 1,
-   "jam": "11:10",
+   "jam": "10:45",
    "lapangan": 2,
    "tim_a": null,
    "tim_b": null,
@@ -522,7 +378,7 @@
   {
    "kat": "GANDA CAMPURAN",
    "hari": 1,
-   "jam": "11:10",
+   "jam": "10:45",
    "lapangan": 3,
    "tim_a": null,
    "tim_b": null,
@@ -538,7 +394,7 @@
   {
    "kat": "GANDA CAMPURAN",
    "hari": 1,
-   "jam": "11:10",
+   "jam": "10:45",
    "lapangan": 4,
    "tim_a": null,
    "tim_b": null,
@@ -616,22 +472,6 @@
    "ronde": "Perebutan Juara 3"
   },
   {
-   "kat": "GANDA PUTRI",
-   "hari": 2,
-   "jam": "09:15",
-   "lapangan": 2,
-   "tim_a": null,
-   "tim_b": null,
-   "skor": "",
-   "dari": [
-    "GPutri-SF1",
-    "GPutri-SF2"
-   ],
-   "catatan": "",
-   "id": "GPutri-P3",
-   "ronde": "Perebutan Juara 3"
-  },
-  {
    "kat": "GANDA CAMPURAN",
    "hari": 2,
    "jam": "09:15",
@@ -645,6 +485,166 @@
    ],
    "catatan": "",
    "id": "GC-P3",
+   "ronde": "Perebutan Juara 3"
+  },
+  {
+   "kat": "GANDA PUTRI",
+   "hari": 1,
+   "jam": "09:05",
+   "lapangan": 4,
+   "tim_a": "STEFANI BERTANIA MOTTO / Audry Leiwakabessy",
+   "tim_b": "Mutmainnah Hafel / shofia dewi",
+   "skor": "",
+   "dari": [
+    null,
+    null
+   ],
+   "catatan": "",
+   "id": "GPutri-PO1",
+   "ronde": "Play-off"
+  },
+  {
+   "kat": "GANDA PUTRI",
+   "hari": 1,
+   "jam": "09:55",
+   "lapangan": 1,
+   "tim_a": "Nesia Qurrota Ayuni / Sheila Dwi Agustina",
+   "tim_b": "Elinora Naikteas Bano / Indriani Rahmah",
+   "skor": "",
+   "dari": [
+    null,
+    null
+   ],
+   "catatan": "",
+   "id": "GPutri-PO2",
+   "ronde": "Play-off"
+  },
+  {
+   "kat": "GANDA PUTRI",
+   "hari": 1,
+   "jam": "09:30",
+   "lapangan": 4,
+   "tim_a": "Rahmawati Nauval / Annisa Pangestuti Utoyo",
+   "tim_b": "Mirna Oktavia Sari / Yunita Messe",
+   "skor": "",
+   "dari": [
+    null,
+    null
+   ],
+   "catatan": "",
+   "id": "GPutri-PO3",
+   "ronde": "Play-off"
+  },
+  {
+   "kat": "GANDA PUTRI",
+   "hari": 1,
+   "jam": "09:55",
+   "lapangan": 2,
+   "tim_a": "Afris Killa / Dyah Fiharjatin",
+   "tim_b": "Himatul Ilma Silfia / Emmistasega Subama",
+   "skor": "",
+   "dari": [
+    null,
+    null
+   ],
+   "catatan": "",
+   "id": "GPutri-PO4",
+   "ronde": "Play-off"
+  },
+  {
+   "kat": "GANDA PUTRI",
+   "hari": 1,
+   "jam": "11:10",
+   "lapangan": 1,
+   "tim_a": "Novita Surya Putri / Fadliah Sarita Rustam",
+   "tim_b": null,
+   "skor": "",
+   "dari": [
+    "BYE-1",
+    "GPutri-PO1"
+   ],
+   "catatan": "",
+   "id": "GPutri-QF1",
+   "ronde": "Perempat Final"
+  },
+  {
+   "kat": "GANDA PUTRI",
+   "hari": 1,
+   "jam": "11:10",
+   "lapangan": 2,
+   "tim_a": "Hartini Realista Lydia Solle / Florian Mayesti Prima R Makin",
+   "tim_b": null,
+   "skor": "",
+   "dari": [
+    "BYE-6",
+    "GPutri-PO3"
+   ],
+   "catatan": "",
+   "id": "GPutri-QF2",
+   "ronde": "Perempat Final"
+  },
+  {
+   "kat": "GANDA PUTRI",
+   "hari": 2,
+   "jam": "08:00",
+   "lapangan": 3,
+   "tim_a": null,
+   "tim_b": null,
+   "skor": "",
+   "dari": [
+    "GPutri-QF1",
+    "GPutri-PO2"
+   ],
+   "catatan": "",
+   "id": "GPutri-SF1",
+   "ronde": "Semifinal"
+  },
+  {
+   "kat": "GANDA PUTRI",
+   "hari": 2,
+   "jam": "08:30",
+   "lapangan": 1,
+   "tim_a": null,
+   "tim_b": null,
+   "skor": "",
+   "dari": [
+    "GPutri-QF2",
+    "GPutri-PO4"
+   ],
+   "catatan": "",
+   "id": "GPutri-SF2",
+   "ronde": "Semifinal"
+  },
+  {
+   "kat": "GANDA PUTRI",
+   "hari": 2,
+   "jam": "10:00",
+   "lapangan": 2,
+   "tim_a": null,
+   "tim_b": null,
+   "skor": "",
+   "dari": [
+    "GPutri-SF1",
+    "GPutri-SF2"
+   ],
+   "catatan": "",
+   "id": "GPutri-F",
+   "ronde": "Final"
+  },
+  {
+   "kat": "GANDA PUTRI",
+   "hari": 2,
+   "jam": "09:15",
+   "lapangan": 2,
+   "tim_a": null,
+   "tim_b": null,
+   "skor": "",
+   "dari": [
+    "GPutri-SF1",
+    "GPutri-SF2"
+   ],
+   "catatan": "",
+   "id": "GPutri-P3",
    "ronde": "Perebutan Juara 3"
   }
  ],
