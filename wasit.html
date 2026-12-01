@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Penugasan Wasit — SM CUP 2026</title>
+<meta name="description" content="Jam, lapangan, dan penugasan wasit SM CUP 2026.">
+<link rel="stylesheet" href="style.css">
+<style>
+.wasit-wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+.wasit-head{padding:36px 0 8px}
+.wasit-head .kick{font-weight:800;font-size:12px;letter-spacing:.24em;opacity:.55}
+.wasit-head h1{font-family:'Display';font-size:44px;line-height:.95;margin-top:8px}
+.wasit-head p{font-size:14px;opacity:.72;margin-top:12px;line-height:1.6;max-width:720px}
+.day{margin-top:32px}
+.day h2{font-family:'Display';font-size:22px;color:var(--navy);border-bottom:3px solid var(--navy);padding-bottom:10px;margin-bottom:0}
+.tbl-wrap{overflow-x:auto;background:#fff;border:1px solid rgba(26,73,115,.14);border-top:0;border-radius:0 0 12px 12px}
+table{width:100%;border-collapse:collapse;min-width:560px}
+th{background:var(--navy);color:var(--cream);font-size:11px;letter-spacing:.12em;text-transform:uppercase;text-align:left;padding:12px 14px}
+td{padding:10px 14px;border-bottom:1px solid rgba(26,73,115,.10);font-size:14px;vertical-align:middle}
+tr:last-child td{border-bottom:0}
+tr:nth-child(even) td{background:#FBF8F1}
+.jam{font-weight:800;color:var(--navy);white-space:nowrap}
+.lap{font-weight:700;text-align:center;white-space:nowrap}
+.laga{font-weight:700;color:var(--navy);font-size:12.5px;letter-spacing:.02em;white-space:nowrap}
+.wasit{font-weight:600}
+.note{font-size:12px;opacity:.55;margin-top:16px;line-height:1.6}
+.back{display:inline-block;margin-top:18px;font-weight:800;font-size:13px;color:var(--navy);text-decoration:none;border-bottom:2px solid var(--hot)}
+@media(max-width:640px){
+  .wasit-head h1{font-size:34px}
+  th,td{padding:9px 10px}
+}
+</style></head>
+<body>
+
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="index.html"><img src="assets/logo.png" alt="LPDP UGM Sinergi Maju"><span class="brand-t">SM CUP <b>2026</b></span></a>
+    <nav class="menu" id="menu">
+      <a href="index.html#kategori">Kategori</a>
+      <a href="index.html#jadwal">Jadwal</a>
+      <a href="index.html#format">Format</a>
+      <a href="index.html#syarat">Syarat</a>
+      <a href="index.html#galeri">Galeri</a>
+      <a href="index.html#donasi">Donasi</a>
+      <a href="bagan.html">Bagan</a>
+      <a href="wasit.html" class="menu-act">Wasit</a>
+      <a href="index.html#daftar" class="btn btn-sm">Daftar</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="wasit-wrap">
+  <div class="wasit-head">
+    <div class="kick">SM CUP 2026 · PENUGASAN WASIT</div>
+    <h1>PENUGASAN WASIT</h1>
+    <p>Jam, lapangan, dan wasit untuk setiap laga. Hari 2 memakai wasit cadangan 1–3. Penugasan perempat final dan Hari 2 dapat menyesuaikan hasil pertandingan.</p>
+  </div>
+  <div id="wasit-root"><p style="font-weight:600;opacity:.65">Memuat…</p></div>
+  <p class="note">Kode laga mengikuti halaman bagan. Halaman ini tidak memuat nomor kontak peserta.</p>
+  <a class="back" href="bagan.html">← Kembali ke bagan</a>
+</div>
+
+<footer class="site-foot">
+  <div class="wrap foot-in">
+    <div class="foot-l">
+      <img src="assets/logo.png" alt="LPDP UGM Sinergi Maju">
+      <div><div class="foot-t">SM CUP 2026 · Sinergi Maju Cup</div><div class="foot-s">Kelurahan LPDP UGM · Divisi Minat dan Bakat</div></div>
+    </div>
+    <div class="foot-r">
+      <a href="bagan.html">Bagan</a>
+      <a href="wasit.html">Wasit</a>
+      <a href="index.html#jadwal">Jadwal</a>
+      <a href="index.html#format">Format</a>
+      <a href="pedoman.html">Pedoman</a>
+    </div>
+  </div>
+  <div class="wrap foot-b"><span>© 2026 Kelurahan LPDP UGM</span><span>Instagram <b>@lpdp.ugm</b></span></div>
+</footer>
+
+<script>
+(function(){
+  var root=document.getElementById('wasit-root');
+  function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+  function tabel(rows){
+    if(!rows.length) return '<p>Tidak ada data.</p>';
+    return '<div class="tbl-wrap"><table><thead><tr><th>Waktu</th><th>Lap.</th><th>Laga</th><th>Wasit</th></tr></thead><tbody>'+
+      rows.map(function(r){
+        return '<tr><td class="jam">'+esc(r.jam)+'</td><td class="lap">'+esc(r.lapangan)+'</td><td class="laga">'+esc(r.laga)+'</td><td class="wasit">'+esc(r.wasit)+'</td></tr>';
+      }).join('')+'</tbody></table></div>';
+  }
+  fetch('wasit.json?t='+Date.now(),{cache:'no-store'})
+    .then(function(r){if(!r.ok) throw new Error('HTTP '+r.status); return r.json();})
+    .then(function(data){
+      var h1=data.filter(function(x){return x.hari===1;});
+      var h2=data.filter(function(x){return x.hari===2;});
+      root.innerHTML =
+        '<section class="day"><h2>Hari 1 · Sabtu, 5 Desember 2026</h2>'+tabel(h1)+'</section>'+
+        '<section class="day"><h2>Hari 2 · Minggu, 6 Desember 2026</h2>'+tabel(h2)+'</section>';
+    })
+    .catch(function(){
+      root.innerHTML='<p style="font-weight:600;opacity:.7">Gagal memuat penugasan. Coba muat ulang halaman.</p>';
+    });
+})();
+</script>
+</body></html>

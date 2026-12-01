@@ -1,0 +1,322 @@
+[
+ {
+  "hari": 1,
+  "jam": "08:15",
+  "lapangan": 1,
+  "laga": "GP-PO1",
+  "wasit": "Primasari Iswardani Hijriyah",
+  "status": "tetap"
+ },
+ {
+  "hari": 1,
+  "jam": "08:15",
+  "lapangan": 2,
+  "laga": "GP-PO5",
+  "wasit": "Riri syafni marjuli",
+  "status": "tetap"
+ },
+ {
+  "hari": 1,
+  "jam": "08:15",
+  "lapangan": 3,
+  "laga": "GP-PO6",
+  "wasit": "Yunita Messe",
+  "status": "tetap"
+ },
+ {
+  "hari": 1,
+  "jam": "08:15",
+  "lapangan": 4,
+  "laga": "GPutri-PO2",
+  "wasit": "Manggala Wiriya Tantra",
+  "status": "tetap"
+ },
+ {
+  "hari": 1,
+  "jam": "08:40",
+  "lapangan": 1,
+  "laga": "GP-PO2",
+  "wasit": "Riri syafni marjuli",
+  "status": "tetap"
+ },
+ {
+  "hari": 1,
+  "jam": "08:40",
+  "lapangan": 2,
+  "laga": "GP-PO4",
+  "wasit": "Cadangan 1",
+  "status": "tetap"
+ },
+ {
+  "hari": 1,
+  "jam": "08:40",
+  "lapangan": 3,
+  "laga": "GPutri-PO1",
+  "wasit": "Cadangan 2",
+  "status": "tetap"
+ },
+ {
+  "hari": 1,
+  "jam": "08:40",
+  "lapangan": 4,
+  "laga": "GPutri-PO4",
+  "wasit": "Cadangan 3",
+  "status": "tetap"
+ },
+ {
+  "hari": 1,
+  "jam": "09:05",
+  "lapangan": 1,
+  "laga": "GC-PO2",
+  "wasit": "I Gede Arya Wiguna",
+  "status": "tetap"
+ },
+ {
+  "hari": 1,
+  "jam": "09:05",
+  "lapangan": 2,
+  "laga": "GC-PO6",
+  "wasit": "Cadangan 3",
+  "status": "tetap"
+ },
+ {
+  "hari": 1,
+  "jam": "09:05",
+  "lapangan": 3,
+  "laga": "GP-PO3",
+  "wasit": "Cadangan 1",
+  "status": "tetap"
+ },
+ {
+  "hari": 1,
+  "jam": "09:05",
+  "lapangan": 4,
+  "laga": "GP-PO7",
+  "wasit": "Cadangan 2",
+  "status": "tetap"
+ },
+ {
+  "hari": 1,
+  "jam": "09:30",
+  "lapangan": 1,
+  "laga": "GC-PO1",
+  "wasit": "Arfandi Ahmad",
+  "status": "tetap"
+ },
+ {
+  "hari": 1,
+  "jam": "09:30",
+  "lapangan": 2,
+  "laga": "GC-PO3",
+  "wasit": "shofia dewi",
+  "status": "tetap"
+ },
+ {
+  "hari": 1,
+  "jam": "09:30",
+  "lapangan": 3,
+  "laga": "GC-PO4",
+  "wasit": "I Gede Arya Wiguna",
+  "status": "tetap"
+ },
+ {
+  "hari": 1,
+  "jam": "09:30",
+  "lapangan": 4,
+  "laga": "GC-PO7",
+  "wasit": "Cadangan 1",
+  "status": "tetap"
+ },
+ {
+  "hari": 1,
+  "jam": "09:55",
+  "lapangan": 1,
+  "laga": "GC-PO5",
+  "wasit": "ARIO WISNU WICAKSONO",
+  "status": "tetap"
+ },
+ {
+  "hari": 1,
+  "jam": "09:55",
+  "lapangan": 2,
+  "laga": "GPutri-PO3",
+  "wasit": "Mohammad Baqiyyatus Salafis Shofi",
+  "status": "tetap"
+ },
+ {
+  "hari": 1,
+  "jam": "10:20",
+  "lapangan": 1,
+  "laga": "GP-QF1",
+  "wasit": "Nesia Qurrota Ayuni",
+  "status": "cek"
+ },
+ {
+  "hari": 1,
+  "jam": "10:20",
+  "lapangan": 2,
+  "laga": "GP-QF2",
+  "wasit": "STEFANI BERTANIA MOTTO",
+  "status": "cek"
+ },
+ {
+  "hari": 1,
+  "jam": "10:20",
+  "lapangan": 3,
+  "laga": "GP-QF3",
+  "wasit": "Primasari Iswardani Hijriyah",
+  "status": "cek"
+ },
+ {
+  "hari": 1,
+  "jam": "10:20",
+  "lapangan": 4,
+  "laga": "GP-QF4",
+  "wasit": "shofia dewi",
+  "status": "cek"
+ },
+ {
+  "hari": 1,
+  "jam": "10:45",
+  "lapangan": 1,
+  "laga": "GPutri-QF1",
+  "wasit": "Praditya Adi Kusudaryani",
+  "status": "cek"
+ },
+ {
+  "hari": 1,
+  "jam": "10:45",
+  "lapangan": 2,
+  "laga": "GPutri-QF2",
+  "wasit": "Rizky Ferrian Ferdiansyah",
+  "status": "cek"
+ },
+ {
+  "hari": 1,
+  "jam": "11:35",
+  "lapangan": 1,
+  "laga": "GC-QF1",
+  "wasit": "Arfandi Ahmad",
+  "status": "cek"
+ },
+ {
+  "hari": 1,
+  "jam": "11:35",
+  "lapangan": 2,
+  "laga": "GC-QF2",
+  "wasit": "ARIO WISNU WICAKSONO",
+  "status": "cek"
+ },
+ {
+  "hari": 1,
+  "jam": "11:35",
+  "lapangan": 3,
+  "laga": "GC-QF3",
+  "wasit": "Mohammad Baqiyyatus Salafis Shofi",
+  "status": "cek"
+ },
+ {
+  "hari": 1,
+  "jam": "11:35",
+  "lapangan": 4,
+  "laga": "GC-QF4",
+  "wasit": "Cadangan 1",
+  "status": "cek"
+ },
+ {
+  "hari": 2,
+  "jam": "08:00",
+  "lapangan": 1,
+  "laga": "GP-SF1",
+  "wasit": "Cadangan 1",
+  "status": "cadangan"
+ },
+ {
+  "hari": 2,
+  "jam": "08:00",
+  "lapangan": 2,
+  "laga": "GP-SF2",
+  "wasit": "Cadangan 2",
+  "status": "cadangan"
+ },
+ {
+  "hari": 2,
+  "jam": "08:00",
+  "lapangan": 3,
+  "laga": "GPutri-SF1",
+  "wasit": "Cadangan 3",
+  "status": "cadangan"
+ },
+ {
+  "hari": 2,
+  "jam": "08:30",
+  "lapangan": 1,
+  "laga": "GPutri-SF2",
+  "wasit": "Cadangan 1",
+  "status": "cadangan"
+ },
+ {
+  "hari": 2,
+  "jam": "08:30",
+  "lapangan": 2,
+  "laga": "GC-SF1",
+  "wasit": "Cadangan 2",
+  "status": "cadangan"
+ },
+ {
+  "hari": 2,
+  "jam": "08:30",
+  "lapangan": 3,
+  "laga": "GC-SF2",
+  "wasit": "Cadangan 3",
+  "status": "cadangan"
+ },
+ {
+  "hari": 2,
+  "jam": "09:15",
+  "lapangan": 1,
+  "laga": "GP-P3",
+  "wasit": "Cadangan 1",
+  "status": "cadangan"
+ },
+ {
+  "hari": 2,
+  "jam": "09:15",
+  "lapangan": 2,
+  "laga": "GPutri-P3",
+  "wasit": "Cadangan 2",
+  "status": "cadangan"
+ },
+ {
+  "hari": 2,
+  "jam": "09:15",
+  "lapangan": 3,
+  "laga": "GC-P3",
+  "wasit": "Cadangan 3",
+  "status": "cadangan"
+ },
+ {
+  "hari": 2,
+  "jam": "10:00",
+  "lapangan": 1,
+  "laga": "GP-F",
+  "wasit": "Cadangan 1",
+  "status": "cadangan"
+ },
+ {
+  "hari": 2,
+  "jam": "10:00",
+  "lapangan": 2,
+  "laga": "GPutri-F",
+  "wasit": "Cadangan 2",
+  "status": "cadangan"
+ },
+ {
+  "hari": 2,
+  "jam": "10:00",
+  "lapangan": 3,
+  "laga": "GC-F",
+  "wasit": "Cadangan 3",
+  "status": "cadangan"
+ }
+]
