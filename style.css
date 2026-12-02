@@ -289,6 +289,9 @@ h2 .y{color:var(--hot)}
 .mitra img{max-height:96px;max-width:100%;width:auto;display:block}
 .mitra.mitra-dark{background:transparent;padding:0}
 .mitra.mitra-dark img{max-height:150px}
+#mitra .mitra{padding:14px 20px}
+#mitra .mitra img{max-height:62px}
+#mitra .mitra.mitra-dark img{max-height:62px}
 @media (max-width:640px){
   .mitra{padding:16px 22px;min-height:96px}
   .mitra img{max-height:70px}
