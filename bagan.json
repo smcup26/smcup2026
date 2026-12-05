@@ -186,7 +186,7 @@
   {
    "kat": "GANDA PUTRA",
    "hari": 2,
-   "jam": "08:00",
+   "jam": "08:45",
    "lapangan": 1,
    "tim_a": "Pathur Razi Qnsyah / Dwiky Adolof Ludji Nguru",
    "tim_b": "Manggala Wiriya Tantra / ARIO WISNU WICAKSONO",
@@ -202,7 +202,7 @@
   {
    "kat": "GANDA PUTRA",
    "hari": 2,
-   "jam": "08:00",
+   "jam": "08:45",
    "lapangan": 2,
    "tim_a": "Tri Susanto / Rizky Ferrian Ferdiansyah",
    "tim_b": "Fahrizal Afriansyah / Sigit Suhardianto",
@@ -218,7 +218,7 @@
   {
    "kat": "GANDA PUTRA",
    "hari": 2,
-   "jam": "10:00",
+   "jam": "10:30",
    "lapangan": 1,
    "tim_a": null,
    "tim_b": null,
@@ -410,7 +410,7 @@
   {
    "kat": "GANDA CAMPURAN",
    "hari": 2,
-   "jam": "08:30",
+   "jam": "08:15",
    "lapangan": 2,
    "tim_a": "Tri Susanto / Himatul Ilma Silfia",
    "tim_b": "Pathur Razi Qnsyah / Elinora Naikteas Bano",
@@ -426,8 +426,8 @@
   {
    "kat": "GANDA CAMPURAN",
    "hari": 2,
-   "jam": "08:30",
-   "lapangan": 3,
+   "jam": "08:15",
+   "lapangan": 1,
    "tim_a": "Manggala Wiriya Tantra / Feni Risma Mei Diana",
    "tim_b": "Angga Nugraha / STEFANI BERTANIA MOTTO",
    "skor": "",
@@ -442,7 +442,7 @@
   {
    "kat": "GANDA CAMPURAN",
    "hari": 2,
-   "jam": "10:00",
+   "jam": "10:30",
    "lapangan": 3,
    "tim_a": null,
    "tim_b": null,
@@ -458,7 +458,7 @@
   {
    "kat": "GANDA PUTRA",
    "hari": 2,
-   "jam": "09:15",
+   "jam": "10:00",
    "lapangan": 1,
    "tim_a": null,
    "tim_b": null,
@@ -474,7 +474,7 @@
   {
    "kat": "GANDA CAMPURAN",
    "hari": 2,
-   "jam": "09:15",
+   "jam": "10:00",
    "lapangan": 3,
    "tim_a": null,
    "tim_b": null,
@@ -586,7 +586,7 @@
   {
    "kat": "GANDA PUTRI",
    "hari": 2,
-   "jam": "08:00",
+   "jam": "08:45",
    "lapangan": 3,
    "tim_a": "STEFANI BERTANIA MOTTO / Audry Leiwakabessy",
    "tim_b": "Nesia Qurrota Ayuni / Sheila Dwi Agustina",
@@ -602,7 +602,7 @@
   {
    "kat": "GANDA PUTRI",
    "hari": 2,
-   "jam": "08:30",
+   "jam": "09:15",
    "lapangan": 1,
    "tim_a": "Hartini Realista Lydia Solle / Florian Mayesti Prima R Makin",
    "tim_b": "Himatul Ilma Silfia / Emmistasega Subama",
@@ -618,7 +618,7 @@
   {
    "kat": "GANDA PUTRI",
    "hari": 2,
-   "jam": "10:00",
+   "jam": "10:30",
    "lapangan": 2,
    "tim_a": null,
    "tim_b": null,
@@ -634,7 +634,7 @@
   {
    "kat": "GANDA PUTRI",
    "hari": 2,
-   "jam": "09:15",
+   "jam": "10:00",
    "lapangan": 2,
    "tim_a": null,
    "tim_b": null,
